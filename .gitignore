@@ -1,0 +1,9 @@
+.venv/
+*.pyc
+*.mp4
+runs
+
+data/
+__pycache__/
+fr.mp4
+paris.mp4
